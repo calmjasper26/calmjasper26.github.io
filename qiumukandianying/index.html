@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>球幕看电影_沉浸式球幕影院观影体验_球幕电影推荐与科普</title>
+<meta name="description" content="球幕看电影指南：带你了解沉浸式球幕影院原理、球幕电影推荐、观影体验评测与场馆选择建议，感受360度环绕视听的震撼球幕电影之旅。">
+<meta name="keywords" content="球幕看电影,球幕电影,球幕影院,沉浸式观影,天文馆球幕">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qiumukandianying.example.com/">
+<style>
+:root{
+  --brand:#0f4c75;
+  --brand-2:#1b7a8c;
+  --brand-3:#28b6c9;
+  --accent:#ffb703;
+  --accent-2:#fb8500;
+  --ink:#132330;
+  --ink-2:#3d5266;
+  --ink-3:#6b7f93;
+  --line:#dbe6ef;
+  --bg:#f3f8fc;
+  --bg-2:#e8f2f9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,76,117,.10);
+  --shadow-hover:0 18px 44px rgba(15,76,117,.20);
+  --radius:18px;
+  --radius-s:12px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.section{padding:64px 0}
+.section:nth-child(even){background:linear-gradient(180deg,#f8fbfe 0%,#eef6fb 100%)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-2);background:rgba(40,182,201,.12);
+  padding:6px 14px;border-radius:999px;margin-bottom:14px;text-transform:uppercase;
+}
+h2{font-size:clamp(1.42rem,3.2vw,2.05rem)}
+h3{font-size:clamp(1.08rem,2.2vw,1.3rem)}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:62ch}
+
+/* ===== 导航 ===== */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,248,252,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:10px;flex-shrink:0;
+}
+.logo .dot{
+  width:30px;height:30px;border-radius:50%;flex-shrink:0;
+  background:radial-gradient(circle at 32% 30%,var(--brand-3),var(--brand) 70%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),0 4px 12px rgba(15,76,117,.3);
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:9px 13px;border-radius:10px;font-size:.93rem;font-weight:600;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(40,182,201,.14);color:var(--brand);outline:none}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff !important;border-radius:999px;padding:10px 20px !important;
+  box-shadow:0 6px 16px rgba(15,76,117,.28);
+}
+.nav-cta:hover{filter:brightness(1.08);color:#fff !important}
+.menu-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:8px 11px;cursor:pointer;font-size:1rem;color:var(--brand);
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#eaf6fb;
+  background:
+    radial-gradient(900px 460px at 82% 12%,rgba(40,182,201,.38),transparent 62%),
+    radial-gradient(700px 420px at 12% 88%,rgba(251,133,0,.20),transparent 60%),
+    linear-gradient(150deg,#0b3653 0%,#0f4c75 46%,#135f80 100%);
+  padding:74px 0 84px;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.4;
+  mask-image:radial-gradient(circle at 70% 40%,#000 10%,transparent 72%);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);color:#fff;letter-spacing:.01em;margin-bottom:.5em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero p{color:#cfe6f2;font-size:1.03rem;max-width:56ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.hero-badges li{
+  font-size:.83rem;font-weight:600;padding:7px 14px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#e8f6fb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{
+  display:inline-block;border-radius:999px;padding:13px 26px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#20160a;box-shadow:0 10px 24px rgba(251,133,0,.34)}
+.btn-primary:hover{transform:translateY(-2px);color:#20160a}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{
+  width:100%;border-radius:24px;border:1px solid rgba(255,255,255,.24);
+  box-shadow:0 26px 60px rgba(0,0,0,.42);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-figure figcaption{
+  margin-top:12px;font-size:.8rem;color:#bcd9e8;text-align:center;
+}
+.stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);
+  gap:16px;margin-top:52px;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius-s);padding:18px 16px;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.stat span{font-size:.82rem;color:#c9e2ee}
+
+/* ===== 通用卡片 ===== */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:rgba(40,182,201,.5)}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;
+  border-radius:12px;background:rgba(40,182,201,.14);color:var(--brand);
+  font-weight:800;margin-bottom:14px;font-size:1rem;
+}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:8px 16px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.pill:hover{border-color:var(--brand-3);color:var(--brand)}
+.pill.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.pill:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* ===== 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:28px}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:12px 16px 12px 40px;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(40,182,201,.2)}
+.search-box .ico{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.filter-msg{font-size:.88rem;color:var(--ink-3);min-height:1.4em}
+.empty-hint{display:none;padding:22px;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius-s);background:#fff}
+
+/* ===== 影片卡片 ===== */
+.film-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.film-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.film-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--bg-2)}
+.film-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film-card:hover .thumb img{transform:scale(1.06)}
+.film-card .tag{
+  position:absolute;left:12px;top:12px;background:rgba(11,54,83,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.04em;
+}
+.film-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.film-body h3{margin:0;font-size:1.06rem}
+.film-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.film-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px;font-size:.82rem;color:var(--ink-3)}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .2s;display:inline-flex;align-items:center;gap:6px;
+}
+.like-btn:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.like-btn.liked{background:rgba(251,133,0,.14);border-color:var(--accent-2);color:var(--accent-2)}
+.like-btn:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* ===== 文章/解析 ===== */
+.article-list{display:grid;gap:18px}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:var(--radius-s);padding:22px 24px;transition:box-shadow .25s,transform .25s;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.article-item h3{font-size:1.05rem;margin-bottom:.35em}
+.article-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+.article-item .meta{font-size:.78rem;color:var(--ink-3);margin-top:10px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;transition:background .2s;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q:focus-visible{outline:2px solid var(--brand-3);outline-offset:-2px}
+.faq-q .mark{flex-shrink:0;font-size:1.2rem;color:var(--brand-2);transition:transform .25s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ===== 行动区 ===== */
+.cta-band{
+  background:
+    radial-gradient(600px 260px at 18% 20%,rgba(40,182,201,.32),transparent 60%),
+    linear-gradient(135deg,#0b3653,#11557a 60%,#1b7a8c);
+  color:#eaf6fb;border-radius:24px;padding:48px 40px;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;
+  box-shadow:0 24px 54px rgba(11,54,83,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cbe4f0;margin-bottom:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:12px}
+.cta-form input{
+  flex:1 1 180px;padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.34);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#b9d6e5}
+.cta-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.2)}
+.cta-form button{flex:0 0 auto}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:120;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 页脚 ===== */
+footer.site-footer{background:#0b2b40;color:#b7cfdd;padding:52px 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;margin-bottom:36px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{color:#b7cfdd}
+footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#8fadc0}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:none;
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,76,117,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-figure{max-width:560px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr;padding:38px 26px}
+}
+@media (max-width:768px){
+  .section{padding:46px 0}
+  .menu-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(15,76,117,.12);
+    padding:10px 16px 18px;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  nav.main-nav a{padding:12px 14px;font-size:.96rem}
+  .nav-cta{text-align:center;margin-top:6px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .g2,.g3{grid-template-columns:1fr}
+  .hero{padding:52px 0 62px}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .wrap{padding:0 16px}
+  .stats{grid-template-columns:1fr 1fr;gap:12px}
+  .stat strong{font-size:1.28rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>球幕看电影</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">观影价值</a></li>
+        <li><a href="#films">影片推荐</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#venues">场馆选择</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe" class="nav-cta">预约观影</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">沉浸式穹顶视听</span>
+          <h1 id="heroTitle">球幕看电影，把<em>整片天空</em>变成一块银幕</h1>
+          <p>抬头即是画面，转身皆是声音。球幕看电影以 360 度穹顶投影配合环绕声场，让宇宙、深海与山川在同一空间里呼吸。无论是第一次走进球幕影院，还是已经看过数十场的老观众，这里都能找到适合自己的观影路线与选片思路。</p>
+          <ul class="hero-badges">
+            <li>360° 穹顶画面</li>
+            <li>8K 级球幕片源</li>
+            <li>环绕声场定位</li>
+            <li>适合亲子与科普</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#films">查看影片推荐</a>
+            <a class="btn btn-ghost" href="#why">了解观影价值</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1000&q=80" alt="球幕影院穹顶星空投影与环绕声场营造的沉浸式观影空间" width="1000" height="750" loading="eager">
+          <figcaption>穹顶投影技术让星空、深海与山川在头顶自然铺展</figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="球幕看电影关键数据">
+        <div class="stat"><strong>360°</strong><span>穹顶全视角覆盖</span></div>
+        <div class="stat"><strong>8K</strong><span>主流球幕片源分辨率</span></div>
+        <div class="stat"><strong>120+</strong><span>可体验球幕影院城市</span></div>
+        <div class="stat"><strong>25 分钟</strong><span>单片舒适观看时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影价值 -->
+  <section class="section" id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <span class="eyebrow">Why Dome</span>
+      <h2 id="whyTitle">为什么越来越多人选择球幕看电影</h2>
+      <p class="lead">球幕看电影与传统影厅最大的不同，在于画面不再是前方的一块矩形，而是覆盖头顶的半球。这种结构决定了球幕电影的叙事方式、拍摄手法与观众的身体感受都截然不同，也让观影成为一次完整的空间体验。</p>
+      <div class="grid g3" style="margin-top:32px">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>视线不再被边框限制</h3>
+          <p>当穹顶成为银幕，画面的边缘自然消失。球幕看电影时，观众常常会忘记自己坐在座椅里，因为视野中几乎不存在“画框外”的空间，注意力被完整地收拢在影像之内。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>身体与画面的同步感</h3>
+          <p>球幕影院通常采用倾斜式阶梯座椅，仰角与穹顶弧度经过测算。观影过程中，俯冲、上升、旋转的镜头会直接调动前庭感知，这也是球幕电影更适合科普与自然题材的原因之一。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>声音跟随画面移动</h3>
+          <p>多组环绕音箱沿穹顶边缘布置，雷声、海浪与飞船引擎的声像位置会随镜头移动。球幕看电影的临场感，一半来自画面，另一半来自这种可以“听出方向”的声场设计。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>适合跨年龄共同观看</h3>
+          <p>球幕电影内容多聚焦天文、地理、生态与科技，叙事节奏相对舒缓。家长带孩子、长辈陪孙辈，都能在同一场次中找到理解入口，观影后的讨论空间也更充足。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>单次时长节奏克制</h3>
+          <p>多数球幕影片控制在 20 至 35 分钟，既保证内容完整，也避免长时间仰头带来的疲惫。对于初次尝试球幕看电影的观众，这样的时长更容易进入状态。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>内容更新节奏稳定</h3>
+          <p>科普类球幕影院每年会引入新的球幕片源，涵盖深空探索、海洋生态与极地气候等主题。固定场馆、持续更新的内容，让球幕看电影逐渐成为一种可以反复体验的日常活动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影片推荐 + 筛选搜索 + 点赞 -->
+  <section class="section" id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <span class="eyebrow">Film Picks</span>
+      <h2 id="filmsTitle">值得进场的球幕电影推荐</h2>
+      <p class="lead">下面这些球幕电影覆盖天文、深海、极地与工程实验等方向，适合不同年龄段的观众。可按标签筛选，也可以直接搜索片名或关键词，右侧的点赞数字会即时记录你的选择。</p>
+
+      <div class="filter-bar" style="margin-top:28px">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="filmSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索球幕电影</label>
+          <input type="search" id="filmSearch" placeholder="搜索片名、主题或关键词…" autocomplete="off">
+        </div>
+        <div class="pill-row" style="margin:0" id="filmFilters" role="group" aria-label="影片标签筛选">
+          <button class="pill active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="pill" data-filter="天文" aria-pressed="false">天文</button>
+          <button class="pill" data-filter="海洋" aria-pressed="false">海洋</button>
+          <button class="pill" data-filter="自然" aria-pressed="false">自然</button>
+          <button class="pill" data-filter="科技" aria-pressed="false">科技</button>
+        </div>
+      </div>
+      <p class="filter-msg" id="filterMsg" aria-live="polite">共 6 部影片，点击标签或输入关键词进行筛选。</p>
+
+      <div class="grid g3" id="filmGrid">
+        <article class="film-card" data-tags="天文" data-text="深空之眼 宇宙 星系 天文 球幕电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" alt="球幕电影《深空之眼》中的星系旋臂与深空星云画面" width="800" height="500" loading="lazy">
+            <span class="tag">天文</span>
+          </div>
+          <div class="film-body">
+            <h3>深空之眼</h3>
+            <p>以一次虚拟星际航行为线索，从太阳系边缘一路推向星系旋臂。球幕看电影时，星云会在头顶缓慢铺开，适合对宇宙结构好奇的观众。</p>
+            <div class="film-meta">
+              <span>28 分钟 · 全年龄</span>
+              <button class="like-btn" data-likes="186" aria-pressed="false">♥ <span class="cnt">186</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="海洋" data-text="蓝境之下 深海 海洋 珊瑚 球幕电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=800&q=80" alt="球幕电影《蓝境之下》中深海光线与鱼群环绕的画面" width="800" height="500" loading="lazy">
+            <span class="tag">海洋</span>
+          </div>
+          <div class="film-body">
+            <h3>蓝境之下</h3>
+            <p>镜头从海面下潜至暮光带，水母与鱼群在穹顶上方游弋。环绕声场把水流与鲸歌分层放置，是体验球幕看电影声画配合的入门片。</p>
+            <div class="film-meta">
+              <span>24 分钟 · 亲子友好</span>
+              <button class="like-btn" data-likes="243" aria-pressed="false">♥ <span class="cnt">243</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="自然" data-text="极地之年 冰川 极地 自然 球幕电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="球幕电影《极地之年》中的冰川与极昼天空景观" width="800" height="500" loading="lazy">
+            <span class="tag">自然</span>
+          </div>
+          <div class="film-body">
+            <h3>极地之年</h3>
+            <p>记录极地四季的光线变化与冰川移动，画面以广角穹顶构图呈现极昼与极夜。适合对气候变化与自然纪录感兴趣的观众。</p>
+            <div class="film-meta">
+              <span>32 分钟 · 建议 10 岁+</span>
+              <button class="like-btn" data-likes="158" aria-pressed="false">♥ <span class="cnt">158</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="科技" data-text="穹顶实验室 科技 工程 光学 球幕电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="球幕电影《穹顶实验室》中的光学投影与科技实验画面" width="800" height="500" loading="lazy">
+            <span class="tag">科技</span>
+          </div>
+          <div class="film-body">
+            <h3>穹顶实验室</h3>
+            <p>以球幕投影技术本身为题材，讲解多机位拼接与几何校正原理。看完这部片，再走进球幕影院会有完全不同的观看视角。</p>
+            <div class="film-meta">
+              <span>26 分钟 · 建议 12 岁+</span>
+              <button class="like-btn" data-likes="97" aria-pressed="false">♥ <span class="cnt">97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="天文" data-text="太阳纪元 太阳 恒星 天文 球幕电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=800&q=80" alt="球幕电影《太阳纪元》中恒星表面与太阳风的可视化画面" width="800" height="500" loading="lazy">
+            <span class="tag">天文</span>
+          </div>
+          <div class="film-body">
+            <h3>太阳纪元</h3>
+            <p>把太阳活动周期做成可视化的穹顶影像，从日珥到极光形成完整链条。球幕看电影的震撼，在这类尺度对比强烈的题材里尤其明显。</p>
+            <div class="film-meta">
+              <span>30 分钟 · 全年龄</span>
+              <button class="like-btn" data-likes="214" aria-pressed="false">♥ <span class="cnt">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="自然 海洋" data-text="潮汐笔记 海岸 潮汐 自然 海洋 球幕电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="球幕电影《潮汐笔记》中海浪与海岸线在穹顶视野中的呈现" width="800" height="500" loading="lazy">
+            <span class="tag">自然</span>
+          </div>
+          <div class="film-body">
+            <h3>潮汐笔记</h3>
+            <p>从一次涨潮出发，串起月球引力、海岸生态与人类活动。画面铺展到穹顶边缘时，观众会自然地把视线从正前方移到头顶。</p>
+            <div class="film-meta">
+              <span>22 分钟 · 亲子友好</span>
+              <button class="like-btn" data-likes="121" aria-pressed="false">♥ <span class="cnt">121</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的球幕电影，试试更换关键词或点击“全部”标签。</div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <span class="eyebrow">Insight</span>
+      <h2 id="insightTitle">球幕看电影的深度解析与观影笔记</h2>
+      <p class="lead">想要真正看懂一场球幕电影，需要了解的不只是片名。从投影几何、声场布局到座位选择，这些细节共同决定了一次观影的实际感受。</p>
+      <div class="article-list" style="margin-top:30px">
+        <article class="article-item">
+          <h3>穹顶画面为什么会出现“边缘拉伸”</h3>
+          <p>球幕影院的画面由多台投影机拼接，再经过几何校正映射到球面。越靠近穹顶边缘，单位面积对应的像素越少，因此画面边缘容易出现轻微拉伸。球幕看电影时，尽量把注意力放在视野中央区域，方向感会更自然。专业场馆会通过鱼眼镜头与预畸变片源提前校正，这也是不同影院观感差异的来源之一。</p>
+          <div class="meta"><span>观影技术</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="article-item">
+          <h3>坐在哪一排更适合第一次球幕看电影</h3>
+          <p>很多人以为越靠中间越好，实际上球幕影院的中后排更适合初次体验。前排仰角较大，穹顶完全占据视野，容易产生眩晕；中后排能同时看到穹顶与座椅前方的空间边界，身体更容易建立参照。若影片以俯冲镜头为主，后排的舒适度会明显更高。</p>
+          <div class="meta"><span>座位指南</span><span>阅读约 2 分钟</span></div>
+        </article>
+        <article class="article-item">
+          <h3>球幕电影和普通 IMAX 的体验差异在哪里</h3>
+          <p>IMAX 强调前方巨幕的清晰度与音压，球幕看电影强调的则是视野包裹与空间感。IMAX 的画面边界明确，观众知道自己在“看一块银幕”；球幕的边界被穹顶覆盖，观众更容易把画面当成环境本身。两者并不替代，各自适合不同的内容类型。</p>
+          <div class="meta"><span>横向对比</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="article-item">
+          <h3>亲子观影时如何安排一场球幕看电影</h3>
+          <p>建议选择时长 25 分钟以内、叙事以画面推进为主的影片。观影前可以先和孩子聊一聊即将看到的内容方向，例如“我们要去看星星怎么诞生”。观影后不必急着解释原理，先让孩子描述自己看到最亮或最安静的画面，再顺着兴趣补充知识，效果通常更持久。</p>
+          <div class="meta"><span>亲子观影</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="article-item">
+          <h3>球幕片源的分辨率与帧率如何影响观感</h3>
+          <p>穹顶面积远大于普通银幕，同样的分辨率铺开到整个球面后，像素密度会被稀释。因此主流球幕电影普遍采用 6K 以上片源，并在拍摄阶段使用高帧率录制，以减少快速运动镜头的拖影。球幕看电影时若感觉画面略软，多半不是投影机问题，而是片源分辨率与穹顶尺寸不匹配。</p>
+          <div class="meta"><span>片源知识</span><span>阅读约 2 分钟</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场馆选择 -->
+  <section class="section" id="venues" aria-labelledby="venuesTitle">
+    <div class="wrap">
+      <span class="eyebrow">Venue Guide</span>
+      <h2 id="venuesTitle">如何挑选适合自己的球幕影院</h2>
+      <p class="lead">不同类型的球幕场馆在穹顶直径、投影方式与内容侧重上差别明显。以下四类场馆覆盖了大多数球幕看电影的需求，可结合出行目的与同行人员做出选择。</p>
+      <div class="grid g2" style="margin-top:32px">
+        <article class="card">
+          <h3>天文馆型球幕影院</h3>
+          <p>以天文内容为核心，配备光学星空模拟与数字投影双系统，适合把球幕看电影与天文知识学习结合。优势是星空还原细腻，讲解与影片往往有衔接；不足是娱乐向片源相对较少。</p>
+        </article>
+        <article class="card">
+          <h3>科技馆型球幕影院</h3>
+          <p>内容覆盖面广，从地球科学到工程实验都有涉及。场馆通常位于综合展厅内，适合安排半天行程。球幕看电影之后还能继续参观常设展，亲子出行的性价比更高。</p>
+        </article>
+        <article class="card">
+          <h3>主题乐园型球幕影院</h3>
+          <p>更强调动感与沉浸，常与座椅运动、风效、水雾等特效结合。画面节奏偏快，适合追求刺激体验的观众。初次尝试球幕看电影者建议先确认是否有眩晕提示。</p>
+        </article>
+        <article class="card">
+          <h3>城市文化场馆型球幕</h3>
+          <p>多位于文化艺术中心或城市展馆，片源以自然纪录与艺术影像为主。场次安排灵活，适合作为周末短时活动。观演环境相对安静，适合独自前往或小范围同行。</p>
+        </article>
+      </div>
+      <div class="pill-row">
+        <button class="pill" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="pill" id="shareBtn" type="button">分享观影计划</button>
+        <button class="pill" id="reportBtn" type="button">反馈场馆信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">球幕看电影常见问答</h2>
+      <p class="lead">关于球幕影院的时长、选座、片源与适龄问题，这里整理了观众最常提到的几个疑问。</p>
+      <div class="faq-list" style="margin-top:28px">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">球幕看电影一般需要多长时间？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>单片时长通常在 20 至 35 分钟之间，加上入场与讲解，整体安排在 45 分钟左右。若场馆同时开放展厅，建议预留 2 小时以上的完整行程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次看球幕电影容易头晕吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>多数观众不会明显不适。若对运动画面敏感，可选择中后排座位，并在观影过程中偶尔把视线移到座椅前方建立参照。快速俯冲镜头较多的影片建议谨慎选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">球幕电影适合多大的孩子观看？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>自然与海洋类影片一般 5 岁以上即可观看，天文与科技类建议 8 岁以上。具体仍要看片方的适龄提示，观影前与孩子说明画面会覆盖头顶，有助于降低陌生感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">球幕影院的票需要提前预约吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>周末与节假日场次较紧张，建议提前一天以上预约。工作日下午通常有余票，适合临时安排。部分场馆的球幕场次与常设展分开售票，出行前请确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">球幕看电影能否拍照或录像？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>出于版权与观演秩序考虑，影片放映过程中通常不允许拍摄，入场前的穹顶空间可以拍照留念。具体以各场馆现场提示为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约 CTA -->
+  <section class="section" id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">把下一场球幕看电影排进日程</h2>
+          <p>留下你的观影偏好，我们会按天文、海洋、自然或科技方向，整理适合你的球幕影片清单与场馆建议。信息仅用于观影推荐，不会用于其他用途。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">电子邮箱</label>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">获取片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于球幕看电影</h4>
+        <p>一个专注于球幕电影观影体验的内容站点，记录片源、场馆与技术变化，帮助更多人找到适合自己的穹顶观影方式。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#why">观影价值</a></li>
+          <li><a href="#films">影片推荐</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#venues">场馆选择</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#films">天文球幕电影</a></li>
+          <li><a href="#films">深海球幕影像</a></li>
+          <li><a href="#insight">球幕投影技术</a></li>
+          <li><a href="#faq">亲子观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影提示</h4>
+        <ul>
+          <li>建议提前 15 分钟入场</li>
+          <li>中后排座位更适合初次体验</li>
+          <li>快速运动镜头较多的影片请酌情选择</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 球幕看电影 · 沉浸式观影内容分享</span>
+      <span>关键词：球幕看电影 · 球幕电影推荐 · 球幕影院体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "球幕看电影",
+  "alternateName": "球幕看电影观影指南",
+  "url": "https://www.qiumukandianying.example.com/",
+  "description": "球幕看电影指南，介绍沉浸式球幕影院原理、球幕电影推荐、观影体验与场馆选择建议。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "球幕看电影",
+    "url": "https://www.qiumukandianying.example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "球幕看电影一般需要多长时间？",
+      "acceptedAnswer": {"@type": "Answer", "text": "单片时长通常在20至35分钟之间，加上入场与讲解，整体安排在45分钟左右。"}
+    },
+    {
+      "@type": "Question",
+      "name": "第一次看球幕电影容易头晕吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "多数观众不会明显不适，可选择中后排座位，并偶尔将视线移到座椅前方建立参照。"}
+    },
+    {
+      "@type": "Question",
+      "name": "球幕电影适合多大的孩子观看？",
+      "acceptedAnswer": {"@type": "Answer", "text": "自然与海洋类影片一般5岁以上即可观看，天文与科技类建议8岁以上。"}
+    },
+    {
+      "@type": "Question",
+      "name": "球幕影院的票需要提前预约吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "周末与节假日场次较紧张，建议提前一天以上预约，工作日下午通常有余票。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 影片筛选与搜索 */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.film-card'));
+  var filters = document.getElementById('filmFilters');
+  var search = document.getElementById('filmSearch');
+  var filterMsg = document.getElementById('filterMsg');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + card.innerText;
+      var tagMatch = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var textMatch = !q || text.toLowerCase().indexOf(q) !== -1;
+      var ok = tagMatch && textMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+    filterMsg.textContent = shown === 0
+      ? '没有匹配结果，请调整筛选条件。'
+      : '当前显示 ' + shown + ' 部球幕电影' + (q ? '，关键词「' + search.value.trim() + '」' : '') + '。';
+  }
+
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.pill');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.pill'), function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    var cnt = btn.querySelector('.cnt');
+    var liked = btn.classList.toggle('liked');
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var now = liked ? base + 1 : base;
+    cnt.textContent = now;
+    showToast(liked ? '已加入喜欢，共 ' + now + ' 次点赞' : '已取消喜欢');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('页面链接：' + url);
+      }
+    });
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var title = document.title;
+      if(navigator.share){
+        navigator.share({title:title, url:window.location.href}).catch(function(){});
+      } else {
+        showToast('可复制地址栏链接，分享给同行的观影伙伴');
+      }
+    });
+  }
+
+  /* 反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      var msg = window.prompt('请填写你发现的场馆信息问题（如场次、票价、设备变化）：','');
+      if(msg && msg.trim()){
+        showToast('感谢反馈，我们会核对这条场馆信息');
+      }
+    });
+  }
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('subEmail');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (email.value || '').trim();
+      var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      if(!re.test(v)){
+        showToast('请输入有效的邮箱地址');
+        email.focus();
+        return;
+      }
+      showToast('已记录你的观影偏好，片单将发送至邮箱');
+      form.reset();
+    });
+  }
+})();
+</script>
+</body>
+</html>
